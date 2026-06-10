@@ -1,0 +1,650 @@
+artist_base,similar_artist,match,match_pct
+Mon Laferte,Natalia Lafourcade,1.0,100.0
+Mon Laferte,Julieta Venegas,0.70416,70.416
+Mon Laferte,Ximena Sariñana,0.620971,62.097100000000005
+Mon Laferte,Gloria Trevi,0.608465,60.846500000000006
+Mon Laferte,Jesse & Joy,0.549436,54.9436
+Mon Laferte,Kenia Os,0.492675,49.2675
+Mon Laferte,Glup!,0.479458,47.9458
+Mon Laferte,Francisca Valenzuela,0.473433,47.3433
+Mon Laferte,Bruses,0.434957,43.4957
+Mon Laferte,Cami,0.425927,42.5927
+Mon Laferte,Javiera Mena,0.425875,42.5875
+Mon Laferte,Jeanette,0.422992,42.2992
+Mon Laferte,Belinda,0.419987,41.9987
+Mon Laferte,Alejandra Guzmán,0.407874,40.7874
+Mon Laferte,Danna Paola,0.406461,40.646100000000004
+Mon Laferte,Fanny Lú,0.396035,39.603500000000004
+Mon Laferte,Los Bunkers,0.393568,39.3568
+Mon Laferte,Paty Cantú,0.384117,38.411699999999996
+Mon Laferte,La Quinta Estación,0.374095,37.4095
+Mon Laferte,Shakira,0.337084,33.7084
+Mon Laferte,Rosario Alfonso,0.33395,33.395
+Mon Laferte,Ha*Ash,0.331202,33.1202
+Mon Laferte,Violeta Parra,0.328173,32.817299999999996
+Mon Laferte,Paloma Mami,0.327265,32.726499999999994
+Mon Laferte,Myriam Hernández,0.326413,32.6413
+Mon Laferte,La Oreja de Van Gogh,0.323909,32.3909
+Mon Laferte,Princesa Alba,0.319622,31.962200000000003
+Mon Laferte,AKRIILA,0.316214,31.6214
+Mon Laferte,Alex Anwandter,0.312601,31.2601
+Mon Laferte,Camila,0.312594,31.2594
+Mon Laferte,Macha y el Bloque Depresivo,0.312036,31.203599999999998
+Mon Laferte,Alejandro Sanz,0.308951,30.8951
+Mon Laferte,Marisela,0.299961,29.9961
+Mon Laferte,Juanes,0.296158,29.615799999999997
+Mon Laferte,Paulina Rubio,0.292821,29.2821
+Mon Laferte,HA-ASH,0.276045,27.604499999999998
+Mon Laferte,Chico Trujillo,0.270639,27.0639
+Mon Laferte,Selena,0.268284,26.828400000000002
+Mon Laferte,Playa Limbo,0.258966,25.896599999999996
+Mon Laferte,Maná,0.255785,25.5785
+Mon Laferte,Los Tres,0.253311,25.3311
+Mon Laferte,Pablo Alborán,0.250866,25.086599999999997
+Mon Laferte,Humbe,0.247096,24.709600000000002
+Mon Laferte,31 Minutos,0.241124,24.1124
+Mon Laferte,Yuridia,0.239989,23.9989
+Mon Laferte,Victor Jara,0.237772,23.7772
+Mon Laferte,Gepe,0.237517,23.7517
+Mon Laferte,Kudai,0.232847,23.2847
+Mon Laferte,María José,0.229198,22.919800000000002
+Mon Laferte,KAROL G,0.227413,22.7413
+Bad Bunny,JHAYCO,1.0,100.0
+Bad Bunny,Rauw Alejandro,0.983359,98.3359
+Bad Bunny,Tainy,0.879957,87.9957
+Bad Bunny,Trio Vegabajeño,0.83354,83.354
+Bad Bunny,Mora,0.829042,82.90419999999999
+Bad Bunny,J Balvin,0.827364,82.7364
+Bad Bunny,Myke Towers,0.773194,77.3194
+Bad Bunny,Omar Courtz,0.703399,70.3399
+Bad Bunny,Feid,0.636015,63.6015
+Bad Bunny,Nio Garcia,0.601337,60.133700000000005
+Bad Bunny,Eladio Carrion,0.568281,56.828100000000006
+Bad Bunny,Arcángel,0.567597,56.7597
+Bad Bunny,Anuel AA,0.540479,54.047900000000006
+Bad Bunny,Alvaro Diaz,0.530394,53.0394
+Bad Bunny,Quevedo,0.494905,49.4905
+Bad Bunny,Young Miko,0.469161,46.9161
+Bad Bunny,Dei V,0.465652,46.565200000000004
+Bad Bunny,Ozuna,0.458563,45.8563
+Bad Bunny,Daddy Yankee,0.447541,44.7541
+Bad Bunny,Sech,0.423427,42.3427
+Bad Bunny,Rvssian,0.422329,42.2329
+Bad Bunny,Bryant Myers,0.407115,40.7115
+Bad Bunny,KAROL G,0.395205,39.5205
+Bad Bunny,Arcangel,0.381051,38.1051
+Bad Bunny,Tego Calderón,0.375767,37.5767
+Bad Bunny,Maluma,0.371965,37.1965
+Bad Bunny,Bizarrap,0.367377,36.737700000000004
+Bad Bunny,Clarent,0.357915,35.7915
+Bad Bunny,Yandel,0.356278,35.6278
+Bad Bunny,Ñengo Flow,0.350859,35.085899999999995
+Bad Bunny,Wisin & Yandel,0.344374,34.437400000000004
+Bad Bunny,Wisin,0.344291,34.4291
+Bad Bunny,Lunay,0.343698,34.3698
+Bad Bunny,Chris Jedi,0.341819,34.1819
+Bad Bunny,Farruko,0.340306,34.0306
+Bad Bunny,RaiNao,0.339423,33.942299999999996
+Bad Bunny,Sky Rompiendo,0.338023,33.8023
+Bad Bunny,Ryan Castro,0.334994,33.4994
+Bad Bunny,Jowell & Randy,0.318903,31.8903
+Bad Bunny,Luar La L,0.318749,31.8749
+Bad Bunny,Jay Wheeler,0.317587,31.7587
+Bad Bunny,Brytiago,0.315313,31.5313
+Bad Bunny,Don Omar,0.312825,31.282500000000002
+Bad Bunny,De La Rose,0.311317,31.131700000000002
+Bad Bunny,Nicky Jam,0.308996,30.8996
+Bad Bunny,Zion & Lennox,0.296316,29.631600000000002
+Bad Bunny,Yan Block,0.295456,29.5456
+Bad Bunny,Jory Boy,0.294018,29.4018
+Bad Bunny,Alejo,0.293077,29.307699999999997
+Bad Bunny,Brray,0.291043,29.1043
+J Balvin,Maluma,1.0,100.0
+J Balvin,Ozuna,0.845209,84.5209
+J Balvin,Nicky Jam,0.806938,80.69380000000001
+J Balvin,Feid,0.697233,69.7233
+J Balvin,Ryan Castro,0.624477,62.4477
+J Balvin,Wisin,0.564851,56.4851
+J Balvin,Daddy Yankee,0.56278,56.27799999999999
+J Balvin,Sech,0.558514,55.8514
+J Balvin,Bad Bunny,0.557556,55.75560000000001
+J Balvin,Yandel,0.554463,55.4463
+J Balvin,Farruko,0.545032,54.50319999999999
+J Balvin,Piso 21,0.532948,53.294799999999995
+J Balvin,Justin Quiles,0.504773,50.4773
+J Balvin,Nio Garcia,0.479994,47.999399999999994
+J Balvin,Rauw Alejandro,0.472418,47.2418
+J Balvin,Lunay,0.471737,47.173700000000004
+J Balvin,JHAYCO,0.466691,46.6691
+J Balvin,Tainy,0.466333,46.6333
+J Balvin,Don Omar,0.466073,46.6073
+J Balvin,Myke Towers,0.44896,44.896
+J Balvin,Arcángel,0.43751,43.751
+J Balvin,KAROL G,0.417042,41.7042
+J Balvin,Wisin & Yandel,0.408224,40.822399999999995
+J Balvin,Zion & Lennox,0.401887,40.1887
+J Balvin,Brytiago,0.367838,36.7838
+J Balvin,Manuel Turizo,0.367006,36.7006
+J Balvin,Rvssian,0.363473,36.3473
+J Balvin,Mora,0.358952,35.8952
+J Balvin,Dalex,0.356989,35.6989
+J Balvin,J Alvarez,0.35694,35.693999999999996
+J Balvin,Tony Dize,0.355853,35.5853
+J Balvin,Maisak,0.348588,34.8588
+J Balvin,Reykon,0.345507,34.5507
+J Balvin,Anuel AA,0.345191,34.5191
+J Balvin,Jory Boy,0.333737,33.3737
+J Balvin,Ovy On The Drums,0.324215,32.421499999999995
+J Balvin,Andy Rivera,0.323652,32.3652
+J Balvin,Natti Natasha,0.323079,32.307900000000004
+J Balvin,Zion,0.317473,31.7473
+J Balvin,Darell,0.315796,31.579600000000003
+J Balvin,Alexis y Fido,0.311225,31.1225
+J Balvin,Kevin Roldan,0.31015,31.014999999999997
+J Balvin,Chris Jedi,0.309584,30.9584
+J Balvin,De La Ghetto,0.302132,30.2132
+J Balvin,Brray,0.298603,29.860300000000002
+J Balvin,Jowell & Randy,0.288147,28.8147
+J Balvin,Danny Ocean,0.285919,28.5919
+J Balvin,Wisin y Yandel,0.284315,28.4315
+J Balvin,Blessd,0.278982,27.8982
+J Balvin,Wolfine,0.273741,27.374100000000002
+Shakira,Paulina Rubio,1.0,100.0
+Shakira,Belinda,0.903864,90.3864
+Shakira,Thalía,0.900947,90.0947
+Shakira,KAROL G,0.693398,69.3398
+Shakira,Danna Paola,0.642673,64.2673
+Shakira,Julieta Venegas,0.629424,62.9424
+Shakira,Jennifer Lopez,0.618485,61.848499999999994
+Shakira,Christina Aguilera,0.609168,60.9168
+Shakira,Gloria Trevi,0.607994,60.799400000000006
+Shakira,Anahí,0.600756,60.075599999999994
+Shakira,Fey,0.555599,55.5599
+Shakira,La Quinta Estación,0.552668,55.2668
+Shakira,Paty Cantú,0.545642,54.5642
+Shakira,Alejandra Guzmán,0.54451,54.45100000000001
+Shakira,Juanes,0.542295,54.229499999999994
+Shakira,Ricky Martin,0.522305,52.2305
+Shakira,Madonna,0.517508,51.7508
+Shakira,La Oreja de Van Gogh,0.498687,49.8687
+Shakira,Nelly Furtado,0.493862,49.3862
+Shakira,Alejandro Sanz,0.49364,49.364000000000004
+Shakira,Britney Spears,0.472049,47.2049
+Shakira,Enrique Iglesias,0.470708,47.0708
+Shakira,Laura Pausini,0.469342,46.9342
+Shakira,Belanova,0.465796,46.5796
+Shakira,Jesse & Joy,0.4603,46.03
+Shakira,Carlos Vives,0.45927,45.927
+Shakira,Selena Gomez,0.449992,44.9992
+Shakira,Fanny Lú,0.449629,44.9629
+Shakira,Kylie Minogue,0.444384,44.4384
+Shakira,Ivete Sangalo,0.429582,42.958200000000005
+Shakira,Katy Perry,0.413916,41.391600000000004
+Shakira,Kudai,0.409796,40.9796
+Shakira,Gloria Estefan,0.409386,40.9386
+Shakira,RBD,0.407954,40.7954
+Shakira,María José,0.407056,40.7056
+Shakira,Lu,0.397958,39.7958
+Shakira,Mónica Naranjo,0.386709,38.6709
+Shakira,Gwen Stefani,0.376778,37.6778
+Shakira,The Pussycat Dolls,0.3755,37.55
+Shakira,Anitta,0.37314,37.314
+Shakira,HA-ASH,0.372298,37.229800000000004
+Shakira,Selena,0.371797,37.1797
+Shakira,Selena Gomez & the Scene,0.368426,36.8426
+Shakira,P!nk,0.364747,36.4747
+Shakira,Miley Cyrus,0.36378,36.378
+Shakira,Fergie,0.362774,36.2774
+Shakira,Yuridia,0.351363,35.1363
+Shakira,Luis Fonsi,0.34856,34.855999999999995
+Shakira,Hilary Duff,0.347148,34.714800000000004
+Shakira,Alanis Morissette,0.340592,34.059200000000004
+Anuel AA,Bryant Myers,1.0,100.0
+Anuel AA,Myke Towers,0.691267,69.1267
+Anuel AA,Dei V,0.669165,66.9165
+Anuel AA,Brytiago,0.650965,65.0965
+Anuel AA,JHAYCO,0.628856,62.8856
+Anuel AA,Luar La L,0.6259,62.59
+Anuel AA,Hades66,0.576258,57.625800000000005
+Anuel AA,Omar Courtz,0.572012,57.2012
+Anuel AA,Clarent,0.545656,54.5656
+Anuel AA,Nio Garcia,0.544633,54.463300000000004
+Anuel AA,DJ Luian,0.53885,53.885000000000005
+Anuel AA,Noriel,0.517769,51.776900000000005
+Anuel AA,Ñengo Flow,0.512754,51.275400000000005
+Anuel AA,Eladio Carrion,0.495926,49.5926
+Anuel AA,Trap Capos,0.492262,49.2262
+Anuel AA,Cosculluela,0.490385,49.0385
+Anuel AA,Mora,0.483162,48.316199999999995
+Anuel AA,Lary Over,0.48166,48.166
+Anuel AA,Ozuna,0.478677,47.8677
+Anuel AA,Chris Jedi,0.477344,47.7344
+Anuel AA,Blessd,0.47056,47.056
+Anuel AA,Alex Rose,0.466041,46.604099999999995
+Anuel AA,Ele A El Dominio,0.4635,46.35
+Anuel AA,Miky Woodz,0.44328,44.328
+Anuel AA,Kendo Kaponi,0.442722,44.2722
+Anuel AA,Farruko,0.416375,41.6375
+Anuel AA,Jon Z,0.41137,41.137
+Anuel AA,Arcángel,0.402003,40.2003
+Anuel AA,Hanzel La H,0.39068,39.068000000000005
+Anuel AA,Pepe Quintana,0.386647,38.6647
+Anuel AA,Arcangel,0.369549,36.9549
+Anuel AA,Lunay,0.357809,35.780899999999995
+Anuel AA,De La Ghetto,0.350321,35.0321
+Anuel AA,Jory Boy,0.336677,33.6677
+Anuel AA,Jhay Cortez,0.33337,33.337
+Anuel AA,Jamby El Favo,0.333353,33.335300000000004
+Anuel AA,Darell,0.331012,33.1012
+Anuel AA,Ñejo,0.326591,32.6591
+Anuel AA,Sech,0.326378,32.6378
+Anuel AA,Justin Quiles,0.319875,31.9875
+Anuel AA,Jere Klein,0.316468,31.646800000000002
+Anuel AA,Cris MJ,0.30909,30.909
+Anuel AA,Quevedo,0.307637,30.7637
+Anuel AA,Feid,0.297484,29.748400000000004
+Anuel AA,Gigolo y La Exce,0.297352,29.7352
+Anuel AA,Yandel,0.295373,29.5373
+Anuel AA,Nicky Jam,0.295252,29.5252
+Anuel AA,Revol,0.269395,26.9395
+Anuel AA,J Alvarez,0.263722,26.3722
+Anuel AA,Sky Rompiendo,0.263487,26.3487
+Kenia Os,Danna Paola,1.0,100.0
+Kenia Os,Belinda,0.515761,51.576100000000004
+Kenia Os,Yeri MUA,0.5096,50.96000000000001
+Kenia Os,Paty Cantú,0.441817,44.1817
+Kenia Os,Gloria Trevi,0.432201,43.2201
+Kenia Os,ARIA BELA,0.400065,40.0065
+Kenia Os,Humbe,0.383504,38.3504
+Kenia Os,Bruses,0.361535,36.1535
+Kenia Os,Jenni Rivera,0.344669,34.4669
+Kenia Os,HA-ASH,0.327089,32.7089
+Kenia Os,Alejandra Guzmán,0.315379,31.5379
+Kenia Os,Emilia,0.306331,30.633100000000002
+Kenia Os,Fanny Lú,0.305279,30.527900000000002
+Kenia Os,Bellakath,0.294067,29.4067
+Kenia Os,Belanova,0.291107,29.1107
+Kenia Os,María José,0.284978,28.4978
+Kenia Os,Kim Loaiza,0.268099,26.8099
+Kenia Os,Yuridia,0.267507,26.7507
+Kenia Os,Paulina Rubio,0.263378,26.3378
+Kenia Os,Mon Laferte,0.260073,26.0073
+Kenia Os,Jesse & Joy,0.258593,25.8593
+Kenia Os,Ingratax,0.244806,24.4806
+Kenia Os,Carla Morrison,0.235306,23.5306
+Kenia Os,Cazzu,0.231785,23.1785
+Kenia Os,Ha*Ash,0.229625,22.9625
+Kenia Os,Tito Double P,0.22839,22.839000000000002
+Kenia Os,Paloma Mami,0.223637,22.3637
+Kenia Os,KAROL G,0.222042,22.2042
+Kenia Os,Tini,0.213166,21.3166
+Kenia Os,Sailorfag,0.208961,20.8961
+Kenia Os,Sofía Reyes,0.208865,20.886499999999998
+Kenia Os,Maria Daniela Y Su Sonido Lasser,0.204975,20.4975
+Kenia Os,Becky G,0.203534,20.3534
+Kenia Os,Marisela,0.194691,19.4691
+Kenia Os,Fey,0.190821,19.0821
+Kenia Os,Thalía,0.186451,18.6451
+Kenia Os,Ana Gabriel,0.18626,18.626
+Kenia Os,Daniela Romo,0.18202,18.201999999999998
+Kenia Os,La Joaqui,0.181874,18.1874
+Kenia Os,El Malilla,0.181868,18.1868
+Kenia Os,CD9,0.179544,17.9544
+Kenia Os,Santos Bravos,0.171497,17.149700000000003
+Kenia Os,Julieta Venegas,0.167218,16.7218
+Kenia Os,Ana Bárbara,0.16366,16.366
+Kenia Os,Reik,0.163146,16.314600000000002
+Kenia Os,Playa Limbo,0.163003,16.3003
+Kenia Os,Ximena Sariñana,0.155228,15.5228
+Kenia Os,Lola Indigo,0.151967,15.1967
+Kenia Os,Ela Taubert,0.148496,14.849599999999999
+Kenia Os,Jósean Log,0.147281,14.7281
+Harry Styles,Louis Tomlinson,1.0,100.0
+Harry Styles,One Direction,0.705178,70.5178
+Harry Styles,Niall Horan,0.648993,64.89930000000001
+Harry Styles,Olivia Rodrigo,0.511815,51.1815
+Harry Styles,ZAYN,0.446806,44.6806
+Harry Styles,5 Seconds of Summer,0.35639,35.638999999999996
+Harry Styles,Taylor Swift,0.326489,32.6489
+Harry Styles,Luke Hemmings,0.307055,30.7055
+Harry Styles,Sabrina Carpenter,0.306977,30.6977
+Harry Styles,Conan Gray,0.302335,30.233500000000003
+Harry Styles,RAYE,0.299268,29.926799999999997
+Harry Styles,Gracie Abrams,0.248735,24.8735
+Harry Styles,sombr,0.240238,24.0238
+Harry Styles,Liam Payne,0.230748,23.0748
+Harry Styles,Audrey Hobert,0.224199,22.419900000000002
+Harry Styles,Lorde,0.223406,22.3406
+Harry Styles,Troye Sivan,0.222003,22.200300000000002
+Harry Styles,Jonas Brothers,0.221881,22.1881
+Harry Styles,Chappell Roan,0.216351,21.635099999999998
+Harry Styles,Maisie Peters,0.197997,19.7997
+Harry Styles,Billie Eilish,0.196898,19.689799999999998
+Harry Styles,Nick Jonas,0.190251,19.025100000000002
+Harry Styles,Holly Humberstone,0.188466,18.8466
+Harry Styles,The 1975,0.187114,18.7114
+Harry Styles,Hayley Williams,0.186189,18.6189
+Harry Styles,Hilary Duff,0.185436,18.543599999999998
+Harry Styles,Shawn Mendes,0.182175,18.2175
+Harry Styles,Madison Beer,0.180391,18.0391
+Harry Styles,Zara Larsson,0.180343,18.0343
+Harry Styles,Demi Lovato,0.179944,17.9944
+Harry Styles,The Driver Era,0.177062,17.7062
+Harry Styles,The Vamps,0.176446,17.6446
+Harry Styles,Cailin Russo,0.173479,17.3479
+Harry Styles,Ruel,0.166372,16.6372
+Harry Styles,Bleachers,0.163225,16.3225
+Harry Styles,Dua Lipa,0.162201,16.220100000000002
+Harry Styles,Halsey,0.156341,15.6341
+Harry Styles,MUNA,0.143863,14.386299999999999
+Harry Styles,Benson Boone,0.13876,13.876
+Harry Styles,Michael Clifford,0.137211,13.7211
+Harry Styles,Katy Perry,0.137086,13.7086
+Harry Styles,Jão,0.135579,13.5579
+Harry Styles,Leigh-Anne,0.135136,13.5136
+Harry Styles,Miley Cyrus,0.134667,13.466700000000001
+Harry Styles,Lily Allen,0.133084,13.3084
+Harry Styles,Maroon 5,0.130993,13.0993
+Harry Styles,Florence + the Machine,0.126837,12.6837
+Harry Styles,Lewis Capaldi,0.126655,12.6655
+Harry Styles,Lana Del Rey,0.126002,12.600200000000001
+Harry Styles,Melanie Martinez,0.125795,12.5795
+Milo J,Trueno,1.0,100.0
+Milo J,Bizarrap,0.681152,68.1152
+Milo J,Wos,0.665103,66.5103
+Milo J,LIT killah,0.460902,46.090199999999996
+Milo J,Paulo Londra,0.432796,43.2796
+Milo J,Cosmic Kid,0.364021,36.4021
+Milo J,Rocko,0.353212,35.321200000000005
+Milo J,Oney1,0.295398,29.5398
+Milo J,Rels B,0.264865,26.486500000000003
+Milo J,Neo Pistea,0.252522,25.252200000000002
+Milo J,Dani Ribba,0.245349,24.5349
+Milo J,Ronpe 99,0.232689,23.268900000000002
+Milo J,Seven Kayne,0.225703,22.5703
+Milo J,Canserbero,0.185194,18.5194
+Milo J,C. Tangana,0.16958,16.958000000000002
+Milo J,Paco Amoroso,0.158166,15.8166
+Milo J,ROBLEIS,0.154081,15.4081
+Milo J,Young Miko,0.141943,14.194300000000002
+Milo J,Chaqueño Palavecino,0.138303,13.830300000000001
+Milo J,Cro,0.137643,13.764299999999999
+Milo J,Homer El Mero Mero,0.131064,13.1064
+Milo J,Mercedes Sosa,0.12679,12.679000000000002
+Milo J,Silvana Estrada,0.122709,12.2709
+Milo J,Álvaro Díaz,0.110441,11.0441
+Milo J,Usted Señalemelo,0.089889,8.9889
+Milo J,Lali,0.088566,8.8566
+Milo J,Soledad,0.087713,8.7713
+Milo J,Abel Pintos,0.081581,8.1581
+Milo J,Emanero,0.076226,7.6226
+Milo J,Jombriel,0.073452,7.3452
+Milo J,DeLaOssa,0.072863,7.2863
+Milo J,Porta,0.07158,7.158
+Milo J,La Joaqui,0.071505,7.1505
+Milo J,Alemán,0.071295,7.1295
+Milo J,ChysteMc,0.068369,6.8369
+Milo J,Dano,0.068029,6.802900000000001
+Milo J,Frozouda,0.063333,6.3333
+Milo J,Rayos Láser,0.06309,6.308999999999999
+Milo J,Santiago Motorizado,0.061661,6.1661
+Milo J,Los Huayra,0.060179,6.0179
+Milo J,Los Manseros Santiagueños,0.059828,5.9828
+Milo J,Neutro Shorty,0.058417,5.8416999999999994
+Milo J,Kevis & Maykyy,0.05579,5.579
+Milo J,ill quentin,0.055575,5.5575
+Milo J,Guitarricadelafuente,0.052744,5.2744
+Milo J,Los Del Fuego,0.05115,5.115
+Milo J,Lara91k,0.050978,5.0978
+Milo J,Horacio Guarany,0.050712,5.0712
+Milo J,Rvfv,0.049145,4.9145
+Milo J,Muerejoven,0.046724,4.6724000000000006
+Siddhartha,Jumbo,1.0,100.0
+Siddhartha,Airbag,0.294954,29.4954
+Siddhartha,Diles que no me maten,0.277664,27.7664
+Siddhartha,León Larregui,0.251578,25.1578
+Siddhartha,Camilo Séptimo,0.24952,24.951999999999998
+Siddhartha,Technicolor Fabrics,0.23157,23.157
+Siddhartha,Zoé,0.22591,22.591
+Siddhartha,Thermo,0.223658,22.3658
+Siddhartha,Reyno,0.212021,21.202099999999998
+Siddhartha,Odisseo,0.178706,17.8706
+Siddhartha,DLD,0.169182,16.9182
+Siddhartha,Enjambre,0.148068,14.8068
+Siddhartha,Little Jesus,0.143762,14.3762
+Siddhartha,Serú Girán,0.139717,13.9717
+Siddhartha,Comisario Pantera,0.131525,13.1525
+Siddhartha,Caloncho,0.130583,13.058300000000001
+Siddhartha,Surfistas del Sistema,0.128416,12.8416
+Siddhartha,Porter,0.117275,11.727500000000001
+Siddhartha,La Gusana Ciega,0.115619,11.5619
+Siddhartha,young tender,0.106941,10.694099999999999
+Siddhartha,División Minúscula,0.096977,9.6977
+Siddhartha,Rubytates,0.096158,9.6158
+Siddhartha,Hello Seahorse!,0.091565,9.1565
+Siddhartha,Kevin Kaarl,0.088561,8.8561
+Siddhartha,Los Daniels,0.086123,8.612300000000001
+Siddhartha,Motel,0.083183,8.3183
+Siddhartha,CLUBZ,0.082345,8.2345
+Siddhartha,Daniela Spalla,0.07982,7.982
+Siddhartha,Esteman,0.07945,7.945
+Siddhartha,Bandalos Chinos,0.078995,7.8995
+Siddhartha,Jósean Log,0.077777,7.7777
+Siddhartha,Carlos Sadness,0.077236,7.7236
+Siddhartha,Los Concorde,0.076379,7.6379
+Siddhartha,José Madero,0.072423,7.2423
+Siddhartha,Elefante,0.07113,7.1129999999999995
+Siddhartha,Allison,0.071116,7.1116
+Siddhartha,Bratty,0.070284,7.0283999999999995
+Siddhartha,Inspector,0.066796,6.6796
+Siddhartha,"Daniel, Me Estás Matando",0.06609,6.609
+Siddhartha,Manuel Medrano,0.065488,6.548800000000001
+Siddhartha,Los Mesoneros,0.064762,6.4762
+Siddhartha,Ed Maverick,0.064556,6.4556000000000004
+Siddhartha,Panteón Rococó,0.063626,6.3626000000000005
+Siddhartha,Caifanes,0.063524,6.352399999999999
+Siddhartha,Volován,0.063342,6.334199999999999
+Siddhartha,Fobia,0.062994,6.2993999999999994
+Siddhartha,Lobel,0.062743,6.274299999999999
+Siddhartha,Elsa y Elmar,0.062515,6.2515
+Siddhartha,Joan Sebastian,0.060518,6.0518
+Siddhartha,Fármacos,0.0603,6.03
+Chayanne,Cristian Castro,1.0,100.0
+Chayanne,Sin Bandera,0.873844,87.3844
+Chayanne,Ricardo Montaner,0.797898,79.7898
+Chayanne,Ricardo Arjona,0.772769,77.2769
+Chayanne,Franco De Vita,0.768541,76.8541
+Chayanne,Camila,0.757849,75.7849
+Chayanne,Reik,0.75586,75.586
+Chayanne,Alex Ubago,0.693637,69.3637
+Chayanne,David Bisbal,0.670728,67.0728
+Chayanne,La Quinta Estación,0.633268,63.326800000000006
+Chayanne,Bacilos,0.632053,63.205299999999994
+Chayanne,Alejandro Sanz,0.629884,62.9884
+Chayanne,Diego Torres,0.619734,61.9734
+Chayanne,Alejandro Fernández,0.57323,57.323
+Chayanne,Juanes,0.563796,56.379599999999996
+Chayanne,Ricky Martin,0.560772,56.077200000000005
+Chayanne,Emmanuel,0.526067,52.6067
+Chayanne,Luis Fonsi,0.522361,52.23609999999999
+Chayanne,Jesse & Joy,0.511283,51.1283
+Chayanne,Carlos Baute,0.48376,48.376000000000005
+Chayanne,Marco Antonio Solís,0.481506,48.1506
+Chayanne,Ha*Ash,0.476211,47.6211
+Chayanne,Kalimba,0.459593,45.9593
+Chayanne,Andy & Lucas,0.456805,45.6805
+Chayanne,Obie Bermúdez,0.456403,45.6403
+Chayanne,Carlos Rivera,0.443714,44.3714
+Chayanne,Reyli Barba,0.43723,43.723
+Chayanne,Maná,0.432465,43.2465
+Chayanne,La Oreja de Van Gogh,0.429279,42.9279
+Chayanne,José Luis Perales,0.412584,41.2584
+Chayanne,Magneto,0.411457,41.145700000000005
+Chayanne,Paulina Rubio,0.397986,39.7986
+Chayanne,Mijares,0.393982,39.3982
+Chayanne,Miguel Bosé,0.391502,39.1502
+Chayanne,Pablo Alborán,0.388464,38.846399999999996
+Chayanne,Carlos Vives,0.386717,38.6717
+Chayanne,Son By Four,0.384575,38.4575
+Chayanne,Ana Gabriel,0.377423,37.7423
+Chayanne,Chichi Peralta,0.377352,37.7352
+Chayanne,Aleks Syntek,0.377091,37.7091
+Chayanne,Axel,0.374611,37.4611
+Chayanne,Río Roma,0.369056,36.9056
+Chayanne,Marisela,0.363107,36.310700000000004
+Chayanne,Noelia,0.362032,36.2032
+Chayanne,Pimpinela,0.355255,35.5255
+Chayanne,Luis Miguel,0.355084,35.5084
+Chayanne,Fonseca,0.35462,35.461999999999996
+Chayanne,Myriam Hernández,0.354204,35.4204
+Chayanne,Marc Anthony,0.348366,34.836600000000004
+Chayanne,Alejandra Guzmán,0.34615,34.615
+Rosalia,Alejandro Sanz,1.0,100.0
+Rosalia,Valeria Castro,0.776138,77.6138
+Rosalia,Eladio Carrión,0.63881,63.881
+Rosalia,Rosalia / Bjork / Yves Tumor,0.542501,54.2501
+Rosalia,Rosalia / Yahritza Y Su Esencia,0.438949,43.8949
+Rosalia,Rosalia;Estrella Morente;Sílvia Pérez Cruz,0.392647,39.264700000000005
+Rosalia,Rosalia / Estrella Morente / Silvia Perez Cruz,0.316573,31.6573
+Rosalia,"Rosalia, Yahritza Y Su Esencia",0.313693,31.3693
+Rosalia,Rosalia;Yahritza Y Su Esencia,0.313477,31.3477
+Rosalia,Rosalia / Carminho,0.285422,28.5422
+Rosalia,Rosalia;Bjork;Yves Tumor,0.277314,27.7314
+Rosalia,Rosalia; Yahritza Y Su Esencia,0.269715,26.9715
+Rosalia,Rosalia Bjork Yves Tumor,0.232636,23.2636
+Rosalia,Rosalia; Bjork; Yves Tumor,0.226054,22.6054
+Rosalia,Rosalia • Estrella Morente • Sílvia Pérez Cruz,0.225361,22.5361
+Rosalia,Rosalia • Yahritza Y Su Esencia,0.225361,22.5361
+Rosalia,Rosalia • Carminho,0.225361,22.5361
+Rosalia,ROSALÍA,0.21975,21.975
+Rosalia,Rosalia • Bjork • Yves Tumor,0.200345,20.0345
+Rosalia,Rosalia Yahritza Y Su Esencia,0.20012,20.012
+Rosalia,Rosalia;Carminho,0.195522,19.5522
+Rosalia,ROSALIA & Yahritza Y Su Esencia,0.193092,19.3092
+Rosalia,"Rosalia, Carminho",0.168091,16.8091
+Rosalia,Rosalia Carminho,0.157636,15.7636
+Rosalia,Rosalia Feat. James Blake,0.133752,13.375200000000001
+Rosalia,Rosalia; Carminho,0.12897,12.897
+Rosalia,Rosalia Estrella Morente Sílvia Pérez Cruz,0.123399,12.3399
+Rosalia,ROSALIA & Carminho,0.119891,11.9891
+Rosalia,ROSALÍA & Carminho,0.112436,11.243599999999999
+Rosalia,Rosalia; Estrella Morente; Sílvia Pérez Cruz,0.110325,11.0325
+Rosalia,Rosalia Feat. Tokischa,0.103687,10.3687
+Rosalia,"ROSALÍA, Estrella Morente & Sílvia Pérez Cruz",0.102371,10.2371
+Rosalia,"Rosalia, Björk, Yves Tumor",0.101629,10.1629
+Rosalia,Sudan Archives,0.091701,9.1701
+Rosalia,ROSALIA FEAT. THE WEEKND,0.090288,9.028799999999999
+Rosalia,"Rosalia, Estrella Morente, Sílvia Pérez Cruz",0.088851,8.8851
+Rosalia,Alba Messa,0.088142,8.8142
+Rosalia,Luzma,0.088142,8.8142
+Rosalia,"Rosalia, Bjork & Yves Tumor",0.08754,8.754000000000001
+Rosalia,Tatishé,0.085628,8.5628
+Rosalia,Rosalia/Yahritza Y Su Esencia,0.085092,8.5092
+Rosalia,Rosalia/Carminho,0.083959,8.395900000000001
+Rosalia,Rosalia/Estrella Morente/Sílvia Pérez Cruz,0.08348,8.347999999999999
+Rosalia,Fede Dorcaz,0.082044,8.2044
+Rosalia,"ROSALIA, Estrella Morente & Sílvia Pérez Cruz",0.077958,7.7958
+Rosalia,Brisa Fenoy,0.077834,7.7834
+Rosalia,ROSALÍA & Yahritza Y Su Esencia,0.072388,7.2387999999999995
+Rosalia,布兰妮·斯皮尔斯,0.070882,7.0882000000000005
+Rosalia,Chiara Parravicini,0.070328,7.0328
+The Neighbourhood,Jesse®,1.0,100.0
+The Neighbourhood,Beach Weather,0.480491,48.0491
+The Neighbourhood,Jaymes Young,0.300852,30.0852
+The Neighbourhood,sombr,0.294751,29.475099999999998
+The Neighbourhood,Arctic Monkeys,0.293394,29.339399999999998
+The Neighbourhood,The 1975,0.258882,25.8882
+The Neighbourhood,Twenty One Pilots,0.242668,24.2668
+The Neighbourhood,Wallows,0.236072,23.6072
+The Neighbourhood,The Technicolors,0.227919,22.791900000000002
+The Neighbourhood,Balu Brigada,0.202118,20.2118
+The Neighbourhood,Cage the Elephant,0.180651,18.0651
+The Neighbourhood,Sports,0.180293,18.0293
+The Neighbourhood,Declan McKenna,0.164559,16.4559
+The Neighbourhood,Lana Del Rey,0.155377,15.5377
+The Neighbourhood,Young the Giant,0.151921,15.1921
+The Neighbourhood,beabadoobee,0.150295,15.0295
+The Neighbourhood,Foster the People,0.149766,14.976600000000001
+The Neighbourhood,Coin,0.146898,14.6898
+The Neighbourhood,girl in red,0.144976,14.497599999999998
+The Neighbourhood,Catfish and the Bottlemen,0.144258,14.425799999999999
+The Neighbourhood,The Last Shadow Puppets,0.143557,14.355699999999999
+The Neighbourhood,Melanie Martinez,0.14305,14.305000000000001
+The Neighbourhood,Grouplove,0.142325,14.2325
+The Neighbourhood,Dominic Fike,0.140967,14.0967
+The Neighbourhood,Inhaler,0.139111,13.911100000000001
+The Neighbourhood,Sir Sly,0.138459,13.8459
+The Neighbourhood,Imagine Dragons,0.136958,13.6958
+The Neighbourhood,Dayglow,0.136215,13.621500000000001
+The Neighbourhood,Nothing But Thieves,0.135083,13.5083
+The Neighbourhood,Current Joys,0.135025,13.502500000000001
+The Neighbourhood,Bad Suns,0.13266,13.266
+The Neighbourhood,Prelow,0.1315,13.15
+The Neighbourhood,The Marías,0.131001,13.100100000000001
+The Neighbourhood,The Strokes,0.130942,13.0942
+The Neighbourhood,Malcolm Todd,0.127504,12.7504
+The Neighbourhood,The Walters,0.126715,12.6715
+The Neighbourhood,TV Girl,0.124837,12.4837
+The Neighbourhood,Sleeping at Last,0.121711,12.1711
+The Neighbourhood,The Drums,0.120287,12.0287
+The Neighbourhood,Cafuné,0.120228,12.0228
+The Neighbourhood,Halsey,0.11851,11.851
+The Neighbourhood,YUNGBLUD,0.116171,11.617099999999999
+The Neighbourhood,Coyote Theory,0.11428,11.428
+The Neighbourhood,Telekinesis,0.114106,11.4106
+The Neighbourhood,Zach Templar,0.111921,11.1921
+The Neighbourhood,VACATIONS,0.111919,11.1919
+The Neighbourhood,Vlad Holiday,0.111542,11.1542
+The Neighbourhood,The Driver Era,0.111475,11.1475
+The Neighbourhood,Matt Maeson,0.110999,11.0999
+The Neighbourhood,wave to earth,0.109242,10.9242
+Humbe,Latin mafia,1.0,100.0
+Humbe,Kenia Os,0.39737,39.737
+Humbe,Danna Paola,0.394125,39.4125
+Humbe,Jósean Log,0.342823,34.2823
+Humbe,Jesse & Joy,0.334668,33.4668
+Humbe,Manuel Medrano,0.320828,32.0828
+Humbe,Reik,0.297418,29.7418
+Humbe,Carla Morrison,0.295706,29.570600000000002
+Humbe,Paty Cantú,0.264758,26.4758
+Humbe,Camila,0.258232,25.8232
+Humbe,Ed Maverick,0.253003,25.300299999999996
+Humbe,CD9,0.251519,25.151899999999998
+Humbe,Ha*Ash,0.221652,22.1652
+Humbe,Yuridia,0.220614,22.0614
+Humbe,Bruses,0.219439,21.9439
+Humbe,Camilo,0.206089,20.6089
+Humbe,Caloncho,0.205023,20.5023
+Humbe,"Daniel, Me Estás Matando",0.19682,19.682
+Humbe,Julión Álvarez y su Norteño Banda,0.19546,19.546
+Humbe,Belinda,0.186033,18.6033
+Humbe,legallyrxx,0.184842,18.4842
+Humbe,León Larregui,0.177091,17.7091
+Humbe,Gloria Trevi,0.17285,17.285
+Humbe,Tito Double P,0.17019,17.019000000000002
+Humbe,Ximena Sariñana,0.168356,16.8356
+Humbe,Silvana Estrada,0.168061,16.806099999999997
+Humbe,Santos Bravos,0.167998,16.7998
+Humbe,Sen Senra,0.167819,16.7819
+Humbe,Alejandra Guzmán,0.16634,16.634
+Humbe,Camilo Séptimo,0.160254,16.0254
+Humbe,Belanova,0.158549,15.854899999999999
+Humbe,Paloma Morphy,0.157734,15.7734
+Humbe,HA-ASH,0.154818,15.481800000000002
+Humbe,Sin Bandera,0.152751,15.2751
+Humbe,Fanny Lú,0.147511,14.751100000000001
+Humbe,Julieta Venegas,0.144758,14.4758
+Humbe,Carín León,0.143683,14.368300000000001
+Humbe,Jenni Rivera,0.138711,13.8711
+Humbe,MÉNE,0.13674,13.674
+Humbe,Zoé,0.136303,13.6303
+Humbe,Mon Laferte,0.135152,13.5152
+Humbe,ARIA BELA,0.133444,13.3444
+Humbe,Little Jesus,0.132158,13.2158
+Humbe,Carin Leon,0.127383,12.738299999999999
+Humbe,Cristian Castro,0.127321,12.732099999999999
+Humbe,AQUIHAYAQUIHAY,0.124937,12.4937
+Humbe,Alejandro Fernández,0.124385,12.4385
+Humbe,Río Roma,0.123326,12.332600000000001
+Humbe,Cazzu,0.121838,12.1838
+Humbe,Ana Gabriel,0.120838,12.0838
